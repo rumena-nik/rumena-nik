@@ -1,16 +1,67 @@
-## Hi there 👋
+<p align="center">
+  <img src="imagens/faixa.svg" alt="Nikolaya Macedo — Criadora de soluções tecnológicas" width="100%">
+</p>
 
-<!--
-**rumena-nik/rumena-nik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img alt="Vibe coding" src="https://img.shields.io/badge/vibe%20coding-com%20IA-0b1424?style=for-the-badge&labelColor=b8892b">
+  <img alt="Custo zero" src="https://img.shields.io/badge/projetos-custo%20zero-0b1424?style=for-the-badge&labelColor=22d3ee">
+  <img alt="Brasil" src="https://img.shields.io/badge/feito%20no-Brasil-0b1424?style=for-the-badge&labelColor=2f8f4e">
+</p>
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou **Nikolaya Macedo** e crio soluções tecnológicas por conta própria. Eu **idealizo, decido e dirijo** cada projeto, do problema real até o produto pronto, usando a inteligência artificial como parceira para construir. Meu foco é tecnologia útil, bonita e acessível: aplicativos que resolvem a vida de verdade, com **custo zero** e cuidado com a privacidade.
+
+---
+
+## Projetos
+
+### 🟢 Meu Espaço · *estudo de caso* · pronto e entregue à cliente
+
+<p align="center">
+  <img src="imagens/meu-espaco-capa.jpg" width="22%" alt="Capa do Meu Espaço">
+  <img src="imagens/meu-espaco-louvor.jpg" width="22%" alt="Espaço de Louvor">
+  <img src="imagens/meu-espaco-tito.jpg" width="22%" alt="Assistente Tito">
+  <img src="imagens/meu-espaco-album.jpg" width="22%" alt="Álbum Minhas Memórias">
+</p>
+
+| | |
+|---|---|
+| **🎯 Desafio** | A cliente queria **um só lugar** para organizar a rotina (compras, agenda, estudos, memórias e momentos de fé), com um assistente por voz como a Alexa, **sem nenhum custo** e com a privacidade garantida. |
+| **💡 Solução** | Um aplicativo instalável (PWA), criado e desenvolvido por mim, com visual inspirado em obras de arte clássicas e um assistente próprio, o **Tito**: atende pela voz, marca timer, alarmes e lembretes, cuida da agenda e da lista de compras, toca músicas e conversa com IA que pesquisa assuntos atuais. Um comparador lê encartes de supermercado com IA (leitura dupla para conferir) e mostra onde a compra sai mais barata. |
+| **✅ Resultado** | Aplicativo **concluído e entregue**, funcionando no celular e no computador, **até sem internet**: 20 hinos instrumentais gravados no próprio projeto, álbuns de fotos e vídeos guardados no aparelho, **180 testes automáticos** aprovados e **custo zero** de operação. |
+
+**Tecnologias:** `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `PWA offline` · `IndexedDB` · `Gemini API` · `Cloudflare Pages` · `Playwright`
+
+> ✅ **Projeto concluído e entregue.** Desenvolvido sob encomenda para uma cliente particular, que detém todos os direitos sobre o aplicativo. Aqui ficam só telas de demonstração e a descrição do meu trabalho. O aplicativo **não está disponível** para uso, cópia ou distribuição.
+
+### 🟡 Robô de dados públicos · *em andamento*
+
+Robô aberto que, todo dia às 8h, coleta encartes de supermercado, lê os preços com IA (só o que mudou, para economizar), guarda o histórico de promoções e a previsão do tempo, com conferências automáticas de qualidade. Roda de graça no GitHub.
+
+### 🔒 Projeto confidencial de IA · *em desenvolvimento*
+
+Um novo projeto de inteligência artificial está sendo criado. Os detalhes são confidenciais por enquanto.
+
+---
+
+## O que eu sei fazer
+
+- **Aplicativos web e instaláveis (PWA)** que funcionam no celular e no computador, inclusive sem internet
+- **Assistentes com IA e voz**: comandos, conversa, pesquisa e leitura de imagens
+- **Automação com robôs** que coletam e organizam dados todos os dias, de graça
+- **Produto do começo ao fim**: ideia, design, testes automáticos, publicação e documentação
+
+---
+
+## Como eu trabalho
+
+1. **Problema real primeiro:** cada projeto nasce de uma necessidade do dia a dia.
+2. **Custo zero:** só ferramentas e serviços gratuitos.
+3. **Privacidade:** dados pessoais ficam no aparelho de quem usa; nada sensível em código público.
+4. **Qualidade comprovada:** testes automáticos a cada mudança e histórico completo de versões.
+5. **IA como parceira:** eu idealizo, decido e reviso; a IA ajuda a construir, sempre de forma transparente.
+
+---
+
+<p align="center"><sub>© 2026 Nikolaya Macedo · <b>Todos os direitos reservados</b> · conteúdo apenas para visualização: cópia ou uso só com autorização · portfólio em constante evolução</sub></p>
