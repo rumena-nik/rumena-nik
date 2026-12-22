@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="imagens/logo-redondo.png" alt="Logo: circuito prateado sobre preto" width="150">
+</p>
+
+<p align="center">
   <img alt="Vibe coding" src="https://img.shields.io/badge/vibe%20coding-com%20IA-0b1424?style=for-the-badge&labelColor=b8892b">
   <img alt="Sem mensalidade" src="https://img.shields.io/badge/apps-sem%20mensalidade-0b1424?style=for-the-badge&labelColor=22d3ee">
   <img alt="Brasil" src="https://img.shields.io/badge/feito%20no-Brasil-0b1424?style=for-the-badge&labelColor=2f8f4e">
