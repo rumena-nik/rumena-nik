@@ -37,9 +37,17 @@ Sou **Nikolaya Macedo** e crio soluções tecnológicas por conta própria. Eu *
 
 > ✅ **Projeto concluído e entregue.** Desenvolvido sob encomenda para uma cliente particular, que detém todos os direitos sobre o aplicativo. Aqui ficam só telas de demonstração e a descrição do meu trabalho. O aplicativo **não está disponível** para uso, cópia ou distribuição.
 
-### 🟡 Robô de dados públicos · *em andamento*
+### 🟢 Lux · *robô de dados públicos* · pronto e no ar
 
-Robô aberto que, todo dia às 8h, coleta encartes de supermercado, lê os preços com IA (só o que mudou, para economizar), guarda o histórico de promoções e a previsão do tempo, com conferências automáticas de qualidade. Funciona sem custo de servidor.
+| | |
+|---|---|
+| **🎯 Desafio** | Acompanhar todos os dias os encartes dos supermercados da Região dos Lagos (RJ), que mudam sem aviso e só existem como imagem, **sem gastar nada** com servidor. |
+| **💡 Solução** | O **Lux**, um robô que trabalha sozinho **todo dia às 8h**: visita os sites, lê os preços das imagens com IA, compara com os dias anteriores para achar promoções e junta a previsão do tempo de 7 dias. A IA lê cada página **duas vezes**, e o preço só vale como verificado quando as duas leituras batem. |
+| **✅ Resultado** | **645 preços de 3 supermercados** na leitura de 21/12/2026, com os duvidosos marcados para conferir. **28 testes automáticos** aprovados, **custo zero** e nenhum dado pessoal guardado. |
+
+**Tecnologias:** `Node.js` · `Playwright` · `Gemini API` · `GitHub Actions` · `sharp`
+
+👉 **[Ver o Lux funcionando](https://github.com/rumena-nik/meu-espaco-robo)** · código aberto para visualização, todos os direitos reservados
 
 ### 🔒 Projeto confidencial de IA · *em desenvolvimento*
 
