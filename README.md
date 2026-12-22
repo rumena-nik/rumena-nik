@@ -31,7 +31,7 @@ Sou **Nikolaya Macedo** e crio soluções tecnológicas por conta própria. Eu *
 |---|---|
 | **🎯 Desafio** | A cliente queria **um só lugar** para organizar a rotina (compras, agenda, estudos, memórias e momentos de fé), com um assistente por voz como a Alexa, **sem mensalidades** e com a privacidade garantida. |
 | **💡 Solução** | Um aplicativo instalável (PWA), criado e desenvolvido por mim, com visual inspirado em obras de arte clássicas e um assistente próprio, o **Tito**: atende pela voz, marca timer, alarmes e lembretes, cuida da agenda e da lista de compras, toca músicas e conversa com IA que pesquisa assuntos atuais. Um comparador lê encartes de supermercado com IA (leitura dupla para conferir) e mostra onde a compra sai mais barata. |
-| **✅ Resultado** | Aplicativo **concluído e entregue**, funcionando no celular e no computador, **até sem internet**: 20 hinos instrumentais gravados no próprio projeto, álbuns de fotos e vídeos guardados no aparelho, **180 testes automáticos** aprovados e **nenhuma mensalidade** para manter. |
+| **✅ Resultado** | Aplicativo **concluído e entregue**, funcionando no celular e no computador, **até sem internet**: 20 hinos instrumentais gravados no próprio projeto, álbuns de fotos e vídeos guardados no aparelho, **293 testes automáticos** aprovados e **nenhuma mensalidade** para manter. |
 
 **Tecnologias:** `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `PWA offline` · `IndexedDB` · `Gemini API` · `Cloudflare Pages` · `Playwright`
 
@@ -47,7 +47,7 @@ Sou **Nikolaya Macedo** e crio soluções tecnológicas por conta própria. Eu *
 
 **Tecnologias:** `Node.js` · `Playwright` · `Gemini API` · `GitHub Actions` · `sharp`
 
-👉 **[Ver o Lux funcionando](https://github.com/rumena-nik/meu-espaco-robo)** · código aberto para visualização, todos os direitos reservados
+> 🔒 **Todos os direitos reservados.** O Lux **não está disponível** para uso, cópia ou distribuição.
 
 ### 🔒 Projeto confidencial de IA · *em desenvolvimento*
 
