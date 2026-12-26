@@ -53,6 +53,25 @@ Sou **Nikolaya Macedo** e crio soluções tecnológicas por conta própria. Eu *
 
 > 🔒 **Todos os direitos reservados.** O Lux **não está disponível** para uso, cópia ou distribuição.
 
+### 🟢 Safot 3 Escola de Idiomas · *estudo de caso* · pronto e entregue a cliente particular
+
+<p align="center">
+  <img src="imagens/safot3-capa.jpg" width="22%" alt="Capa do Safot 3, com um avião sobre as nuvens">
+  <img src="imagens/safot3-maleta.jpg" width="22%" alt="Dicionário de viagem dentro de uma maleta de couro">
+  <img src="imagens/safot3-professores.jpg" width="22%" alt="Entrada das salas, com os professores">
+  <img src="imagens/safot3-sala.jpg" width="22%" alt="Sala de inglês">
+</p>
+
+| | |
+|---|---|
+| **🎯 Desafio** | Ensinar inglês, francês e espanhol a brasileiros que **trabalham, viajam e têm pouco tempo**, das primeiras letras à conversa, sem aulas cansativas. |
+| **💡 Solução** | Uma escola dentro do aplicativo, com uma sala para cada idioma. O método segue o caminho natural de uma criança: primeiro ver, ouvir e entender; só depois praticar. Tem livros numerados em 5 etapas, treinos de 3, 7 ou 15 minutos, joguinhos, dicionário de viagem, conversas guiadas e provas com certificado. |
+| **✅ Resultado** | Curso **concluído nos três idiomas**: 33 livros e uma jornada de 30 lições em cada um, 11 joguinhos e mais de **7 mil falas gravadas**. Funciona no celular e no computador, com **testes automáticos** nos três idiomas. |
+
+**Tecnologias:** `JavaScript` · `PWA` · `Web Audio` · `Python` · `Voz neural` · `Playwright`
+
+> ✅ **Projeto concluído e entregue. Confidencial.** Desenvolvido sob encomenda para cliente particular, que detém todos os direitos sobre o aplicativo. Aqui ficam só telas de demonstração e a descrição do meu trabalho. O aplicativo **não está disponível** para uso, cópia ou distribuição.
+
 ### 🔒 Projeto confidencial de IA · *em desenvolvimento*
 
 Um novo projeto de inteligência artificial está sendo criado. Os detalhes são confidenciais por enquanto.
